@@ -1322,7 +1322,7 @@ static void pixmap_update(tilemap_t *tmap, const rectangle *cliprect)
 	}
 
 	/* mark it all clean */
-	if (mincol == 0 && minrow == 0 && maxcol == tmap->cols - 1 && maxcol == tmap->rows - 1)
+	if (mincol == 0 && minrow == 0 && maxcol == tmap->cols - 1 && maxrow == tmap->rows - 1)
 		tmap->all_tiles_clean = TRUE;
 }
 
